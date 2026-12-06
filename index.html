@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>fanotech.ir</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background: #f5f5f5;
+        }
+        .error-box {
+            max-width: 500px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-top: 4px solid #ea4335;
+        }
+        .error-code {
+            font-family: monospace;
+            font-size: 14px;
+            color: #5f6368;
+            margin-top: 20px;
+        }
+        button {
+            background: #9aa0a6; /* رنگ خاکستری */
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            margin-top: 20px;
+            cursor: not-allowed; /* نشانگر موس به شکل غیرفعال */
+        }
+        .url {
+            color: #1a73e8;
+            word-break: break-all;
+        }
+        .status-text {
+            font-size: 16px;
+            color: #ea4335;
+            margin-top: 20px;
+            font-weight: bold;
+            background: #fce8e6;
+            padding: 10px;
+            border-radius: 4px;
+        }
+    </style>
+    <script>
+        // فقط نمایش پیغام هشدار اولیه
+        window.onload = function() {
+            alert("شما نمی‌توانید به https://fanotech.ir/03mwv مراجعه کنید. سایت موقتاً مسدود شده است. (ERR_CONNECTION_REFUSED)");
+        };
+    </script>
+</head>
+<body>
+    <div class="error-box">
+        <h2 style="color:#ea4335;">⛔ دسترسی به این سایت امکان‌پذیر نیست</h2>
+        <p><strong class="url">fanotech.ir/03mwv</strong> از برقراری ارتباط خودداری کرد.</p>
+        <p>سایت موقتاً مسدود شده است.</p>
+        
+        <div class="status-text">
+            دسترسی شما موقتاً مسدود شده است
+        </div>
+
+        <div class="error-code">
+            ERR_CONNECTION_REFUSED<br>
+            🛡️ هشدار امنیتی
+        </div>
+        
+        <button disabled="disabled">تلاش مجدد</button>
+    </div>
+</body>
+  </html>
